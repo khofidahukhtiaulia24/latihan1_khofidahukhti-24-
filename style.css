@@ -1,0 +1,46 @@
+*{ 
+    margin: 0px;
+    padding: 0px;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+ }
+header nav{
+    background-color: rgb(204, 89, 169);
+    padding: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+}
+header nav ul li{
+    margin-left: 20px;
+}
+header nav div h3{
+margin-left: 20px;
+}
+header nav ul li a{
+    color:bisque;
+    text-decoration: none;
+}
+header nav ul li a.active,
+headre nav ul li a:hover{
+    color:rgb(250, 159, 47);  
+}
+.banner{
+    width: 100%;
+    overflow: hidden;
+}
+.banner img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
